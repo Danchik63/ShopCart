@@ -26,7 +26,7 @@ namespace ShopCart
                     break;
 
                 case "3":
-
+                    CalculatrTotal.Execute(products);
                     break;
 
                 case "0":
