@@ -18,7 +18,18 @@ namespace ShopCart
             switch(Console.ReadLine())
             {
                 case "1":
+                    Console.WriteLine("Введите имя товара");
+                    string name = Console.ReadLine();
 
+                    Console.WriteLine("Введите цену товара");
+                    string price = Console.ReadLine();
+
+                    products.Add(new Product
+                    {
+                        Name = name,
+                        Price = price
+                    });
+                    Console.WriteLine("Товар добавлен в корзину!");
                     break;
 
                 case "2":
