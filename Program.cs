@@ -22,7 +22,7 @@ namespace ShopCart
                     break;
 
                 case "2":
-
+                    ShowCart.Execute(products);
                     break;
 
                 case "3":
