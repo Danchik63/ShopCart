@@ -24,11 +24,8 @@ namespace ShopCart
                     Console.WriteLine("Введите цену товара");
                     string price = Console.ReadLine();
 
-                    products.Add(new Product
-                    {
-                        Name = name,
-                        Price = price
-                    });
+                    products.Add(AddProduct.Execute(name, price));
+
                     Console.WriteLine("Товар добавлен в корзину!");
                     break;
 
